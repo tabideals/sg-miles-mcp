@@ -13,6 +13,12 @@
       "version": "0.1.0"
     }
   ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tabideals.com/mcp"
+    }
+  ],
   "repository": {
     "source": "github",
     "url": "https://github.com/tabideals/sg-miles-mcp"

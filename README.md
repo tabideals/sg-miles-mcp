@@ -22,14 +22,21 @@ Or declare it in your MCP host config:
 
 No API key. The server only reads public JSON from tabideals.com.
 
+Or skip the install — the same four tools are served remotely over
+Streamable HTTP, read-only, no auth:
+
+```json
+{ "mcpServers": { "tabi-deals": { "url": "https://tabideals.com/mcp" } } }
+```
+
 ## Tools
 
 | Tool | Parameters | Returns |
 | --- | --- | --- |
-| `mcc_lookup` | `slug` (e.g. `grabfood`) | Per-channel Visa/Mastercard MCC, confidence, notes, last-verified date |
-| `card_changes` | `limit` (optional) | Recent card term changes with effective dates and before/after detail |
-| `cards` | none | Tracked Singapore cards with issuer, network, headline earn rates |
-| `spontaneous_escapes` | `month` (`YYYY-MM`) | Discounted award routes with miles per cabin |
+| `lookup_mcc` | `slug` (e.g. `grabfood`) | Per-channel Visa/Mastercard MCC, confidence, notes, last-verified date |
+| `list_card_changes` | `limit` (optional) | Recent card term changes with effective dates and before/after detail |
+| `list_cards` | none | Tracked Singapore cards with issuer, network, headline earn rates |
+| `get_spontaneous_escapes` | `month` (`YYYY-MM`) | Discounted award routes with miles per cabin |
 
 ## Skill
 
