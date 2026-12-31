@@ -26,15 +26,15 @@ const init = [
 test("initialize + tools/list exposes 4 tools", async () => {
   const r = await rpc([...init, { jsonrpc: "2.0", id: 2, method: "tools/list" }]);
   const tools = r.find((x) => x.id === 2).result.tools.map((t) => t.name);
-  assert.deepEqual(tools.sort(), ["card_changes", "cards", "mcc_lookup", "spontaneous_escapes"]);
+  assert.deepEqual(tools.sort(), ["get_spontaneous_escapes", "list_card_changes", "list_cards", "lookup_mcc"]);
 });
-test("mcc_lookup rejects path traversal slug", async () => {
-  const r = await rpc([...init, { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "mcc_lookup", arguments: { slug: "../changes" } } }]);
+test("lookup_mcc rejects path traversal slug", async () => {
+  const r = await rpc([...init, { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "lookup_mcc", arguments: { slug: "../changes" } } }]);
   const res = r.find((x) => x.id === 3);
   assert.ok(res.error || res.result?.isError, "traversal slug must error");
 });
-test("spontaneous_escapes rejects bad month", async () => {
-  const r = await rpc([...init, { jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "spontaneous_escapes", arguments: { month: "2027-13-99" } } }]);
+test("get_spontaneous_escapes rejects bad month", async () => {
+  const r = await rpc([...init, { jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "get_spontaneous_escapes", arguments: { month: "2027-13-99" } } }]);
   const res = r.find((x) => x.id === 4);
   assert.ok(res.error || res.result?.isError);
 });
