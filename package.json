@@ -1,9 +1,24 @@
 {
   "name": "@tabideals/sg-miles-mcp",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "description": "MCP server for Singapore MCC lookup, card changes and KrisFlyer Spontaneous Escapes (Tabi Deals)",
   "type": "module",
-  "bin": { "sg-miles-mcp": "src/server.js" },
+  "bin": {
+    "sg-miles-mcp": "src/server.js"
+  },
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/server.test.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
 }
