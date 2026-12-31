@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tabi-deals": {
+      "command": "npx",
+      "args": ["-y", "@tabideals/sg-miles-mcp"]
+    }
+  }
+}
