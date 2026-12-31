@@ -2,21 +2,23 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
+import { buildUserAgent } from "./user-agent.js";
 
 const BASE = "https://tabideals.com";
+const server = new McpServer({ name: "tabi-deals", version: "0.1.0" });
 const cache = new Map();
 async function getJson(path) {
   const hit = cache.get(path);
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
-  const r = await fetch(BASE + path, { headers: { "user-agent": "sg-miles-mcp/0.1" }, signal: AbortSignal.timeout(10000), redirect: "error" });
+  // clientInfo from the MCP initialize handshake; sanitized in buildUserAgent.
+  const userAgent = buildUserAgent(server.server.getClientVersion());
+  const r = await fetch(BASE + path, { headers: { "user-agent": userAgent }, signal: AbortSignal.timeout(10000), redirect: "error" });
   if (!r.ok) throw new Error(`${path} -> HTTP ${r.status}`);
   const data = await r.json();
   cache.set(path, { at: Date.now(), data });
   return data;
 }
 const text = (data) => ({ content: [{ type: "text", text: JSON.stringify(data, null, 1) }] });
-
-const server = new McpServer({ name: "tabi-deals", version: "0.1.0" });
 
 server.tool("mcc_lookup", "Returns a Singapore merchant's MCC codes by channel (in-app vs in-store) for Visa and Mastercard, with confidence level, notes, and last-verified date. Input: merchant slug, e.g. grabfood. Use before assuming a category bonus applies.",
   { slug: z.string().regex(/^[a-z0-9][a-z0-9-]{0,63}$/) },
