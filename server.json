@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Singapore MCC lookup, card term changes, earn rates, KrisFlyer Spontaneous Escapes.",
+  "name": "io.github.tabideals/sg-miles-mcp",
+  "packages": [
+    {
+      "identifier": "@tabideals/sg-miles-mcp",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/tabideals/sg-miles-mcp"
+  },
+  "title": "Tabi Deals \u2014 Singapore Miles & MCC",
+  "version": "0.1.0",
+  "websiteUrl": "https://tabideals.com"
+}

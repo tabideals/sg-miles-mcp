@@ -35,11 +35,13 @@
     "plugin.json",
     "mcp.json",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "server.json"
   ],
   "repository": {
     "type": "git",
     "url": "https://github.com/tabideals/sg-miles-mcp"
   },
-  "homepage": "https://tabideals.com"
+  "homepage": "https://tabideals.com",
+  "mcpName": "io.github.tabideals/sg-miles-mcp"
 }
