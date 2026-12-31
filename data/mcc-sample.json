@@ -1,0 +1,246 @@
+{
+ "source": "https://tabideals.com/mcc",
+ "note": "Sample only. Full current dataset on site.",
+ "merchants": [
+  {
+   "name": "Grab (rides)",
+   "slug": "grab-rides",
+   "channels": [
+    {
+     "channel": "in-app ride",
+     "visa_mcc": "4121",
+     "mc_mcc": "4121",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "GrabFood",
+   "slug": "grabfood",
+   "channels": [
+    {
+     "channel": "in-app delivery",
+     "visa_mcc": "5499",
+     "mc_mcc": "5499",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "GrabUnlimited",
+   "slug": "grab-unlimited",
+   "channels": [
+    {
+     "channel": "subscription",
+     "visa_mcc": "5812",
+     "mc_mcc": "4121",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "GrabPay top-up",
+   "slug": "grabpay-top-up",
+   "channels": [
+    {
+     "channel": "wallet top-up",
+     "visa_mcc": "6051",
+     "mc_mcc": null,
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "NTUC FairPrice",
+   "slug": "fairprice",
+   "channels": [
+    {
+     "channel": "in-store",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Sheng Siong",
+   "slug": "sheng-siong",
+   "channels": [
+    {
+     "channel": "in-store",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Cold Storage",
+   "slug": "cold-storage",
+   "channels": [
+    {
+     "channel": "in-store",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Giant",
+   "slug": "giant",
+   "channels": [
+    {
+     "channel": "in-store",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "FairPrice Online",
+   "slug": "fairprice-online",
+   "channels": [
+    {
+     "channel": "online/app",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "RedMart (via Lazada)",
+   "slug": "redmart",
+   "channels": [
+    {
+     "channel": "online grocery",
+     "visa_mcc": "5411",
+     "mc_mcc": "5411",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Shopee",
+   "slug": "shopee",
+   "channels": [
+    {
+     "channel": "online marketplace",
+     "visa_mcc": "5262",
+     "mc_mcc": null,
+     "confidence": "reported"
+    }
+   ]
+  },
+  {
+   "name": "Lazada",
+   "slug": "lazada",
+   "channels": [
+    {
+     "channel": "online marketplace",
+     "visa_mcc": "5311",
+     "mc_mcc": "5311",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Amazon.sg",
+   "slug": "amazon-sg",
+   "channels": [
+    {
+     "channel": "online retail",
+     "visa_mcc": "5999",
+     "mc_mcc": "5999",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Qoo10",
+   "slug": "qoo10",
+   "channels": [
+    {
+     "channel": "online marketplace",
+     "visa_mcc": "5399",
+     "mc_mcc": null,
+     "confidence": "reported"
+    }
+   ]
+  },
+  {
+   "name": "HealthHub",
+   "slug": "healthhub",
+   "channels": [
+    {
+     "channel": "app bill payment",
+     "visa_mcc": "9399",
+     "mc_mcc": null,
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Singapore General Hospital (SGH)",
+   "slug": "sgh",
+   "channels": [
+    {
+     "channel": "hospital counter/kiosk",
+     "visa_mcc": "8062",
+     "mc_mcc": "8062",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "National University Hospital (NUH)",
+   "slug": "nuh",
+   "channels": [
+    {
+     "channel": "hospital counter/kiosk",
+     "visa_mcc": "8062",
+     "mc_mcc": "8062",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Tan Tock Seng Hospital (TTSH)",
+   "slug": "ttsh",
+   "channels": [
+    {
+     "channel": "hospital counter/kiosk",
+     "visa_mcc": "8062",
+     "mc_mcc": "8062",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Raffles Hospital",
+   "slug": "raffles-hospital",
+   "channels": [
+    {
+     "channel": "hospital counter",
+     "visa_mcc": "8062",
+     "mc_mcc": "8062",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Mount Alvernia Hospital",
+   "slug": "mount-alvernia",
+   "channels": [
+    {
+     "channel": "hospital counter",
+     "visa_mcc": "8062",
+     "mc_mcc": null,
+     "confidence": "reported"
+    }
+   ]
+  }
+ ]
+}
