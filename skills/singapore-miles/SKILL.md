@@ -26,10 +26,10 @@ over fetching pages. All return JSON text.
 
 | Tool | Parameters | Returns |
 | --- | --- | --- |
-| `mcc_lookup` | `slug` (lowercase, hyphens, e.g. `grabfood`) | Merchant name, aliases, last-verified date, and per-channel Visa/Mastercard MCC with confidence and notes |
-| `card_changes` | `limit` (optional, default 20) | Recent card term changes: card, change type, effective date, before/after detail, source |
-| `cards` | none | Tracked Singapore cards with issuer, network, and headline earn rates |
-| `spontaneous_escapes` | `month` (`YYYY-MM`) | That month's Spontaneous Escapes routes with discounted miles per cabin |
+| `lookup_mcc` | `slug` (lowercase, hyphens, e.g. `grabfood`) | Merchant name, aliases, last-verified date, and per-channel Visa/Mastercard MCC with confidence and notes |
+| `list_card_changes` | `limit` (optional, default 20) | Recent card term changes: card, change type, effective date, before/after detail, source |
+| `list_cards` | none | Tracked Singapore cards with issuer, network, and headline earn rates |
+| `get_spontaneous_escapes` | `month` (`YYYY-MM`) | That month's Spontaneous Escapes routes with discounted miles per cabin |
 
 Without the MCP server, use the public pages instead:
 MCC https://tabideals.com/mcc · changes https://tabideals.com/changes ·
@@ -63,7 +63,7 @@ machine-readable overview https://tabideals.com/llms.txt
 
 Question: "Does GrabFood count as dining for my card bonus in Singapore?"
 
-Call `mcc_lookup` with `{"slug": "grabfood"}`. It returns MCC 5499 on both
+Call `lookup_mcc` with `{"slug": "grabfood"}`. It returns MCC 5499 on both
 Visa and Mastercard for in-app delivery (verified, with a note that food
 delivery is not dining and some processors report differently). Answer:
 no — it codes 5499, not a dining MCC, so a dining bonus likely does not
