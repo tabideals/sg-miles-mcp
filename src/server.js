@@ -8,7 +8,7 @@ const cache = new Map();
 async function getJson(path) {
   const hit = cache.get(path);
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
-  const r = await fetch(BASE + path, { headers: { "user-agent": "sg-miles-mcp/0.2" }, signal: AbortSignal.timeout(10000), redirect: "error" });
+  const r = await fetch(BASE + path, { headers: { "user-agent": "sg-miles-mcp/0.1" }, signal: AbortSignal.timeout(10000), redirect: "error" });
   if (!r.ok) throw new Error(`${path} -> HTTP ${r.status}`);
   const data = await r.json();
   cache.set(path, { at: Date.now(), data });
@@ -16,7 +16,7 @@ async function getJson(path) {
 }
 const text = (data) => ({ content: [{ type: "text", text: JSON.stringify(data, null, 1) }] });
 
-const server = new McpServer({ name: "tabi-deals", version: "0.2.0" });
+const server = new McpServer({ name: "tabi-deals", version: "0.1.0" });
 
 server.tool("mcc_lookup", "Look up a Singapore merchant's MCC by slug (e.g. grabfood). Visa/Mastercard MCC by channel with confidence.",
   { slug: z.string().regex(/^[a-z0-9][a-z0-9-]{0,63}$/) },
